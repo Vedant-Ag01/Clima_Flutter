@@ -1,16 +1,29 @@
-# clima_flutter
+# Clima Flutter 🌦️
 
-A new Flutter project.
+A weather application built using Flutter that displays real-time weather data based on the user’s current location or a searched city.
 
-## Getting Started
+This project was originally built as part of a Flutter learning course and has been extended independently with additional features and improvements.
 
-This project is a starting point for a Flutter application.
+## Features
+- Fetches current weather using the OpenWeather API
+- Uses device location to show local weather
+- Allows searching weather by city name
+- Displays temperature, weather condition icon, and message
+- Handles network and location failures 
+- Retry mechanism on errors
+- Timeout handling for location requests
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
+- Flutter
+- Dart
+- OpenWeather REST API
+- Location services
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Improvements Made Beyond the Course
+- Added proper error handling for network and location failures
+- Implemented timeout logic to prevent infinite loading
+- Added retry option for failed API calls
+- Defensive parsing of API responses to avoid runtime crashes
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notes
+This project was built for learning purposes and focuses on writing clean, understandable, and maintainable code rather than advanced UI polish.
